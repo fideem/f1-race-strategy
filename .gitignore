@@ -220,5 +220,7 @@ __marimo__/
 .streamlit/secrets.toml
 cache/
 
-# Dane pobierane lokalnie (cache OpenF1, parquet)
+# Data downloaded locally (OpenF1 cache, parquet)
 data/
+README.before-model.md
+notebooks/*.draft.ipynb

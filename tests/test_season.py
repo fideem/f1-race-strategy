@@ -1,5 +1,4 @@
-"""Test logiki build_lap_table na małych, ręcznie zrobionych danych (bez internetu).
-Przejdzie, gdy zrobisz TODO 1-3 w season.py.  Uruchom: uv run pytest -v"""
+"""Tests build_lap_table logic on small hand-made data (no internet).  Run: uv run pytest -v"""
 
 import pandas as pd
 
@@ -31,7 +30,7 @@ def fake_fetch(endpoint, **params):
 def test_build_lap_table(monkeypatch):
     monkeypatch.setattr(season, "fetch", fake_fetch)
     df = season.build_lap_table(1).sort_values("lap_number").reset_index(drop=True)
-    assert len(df) == 6  # każde okrążenie dokładnie raz
+    assert len(df) == 6  # every lap exactly once
     assert df["compound"].tolist() == ["MEDIUM"] * 4 + ["HARD"] * 2
     assert df["tyre_age"].tolist() == [0, 1, 2, 3, 2, 3]
     assert df.loc[df["lap_number"] == 4, "is_pit_in_lap"].item()

@@ -1,0 +1,47 @@
+{
+  "cleaning": {
+    "all laps": 26226,
+    "with lap time": 26212,
+    "dry compounds": 24905,
+    "no races with wet running": 23589,
+    "no lap 1 / pit in / pit out / SC": 21212,
+    "no laps slower than 107% of driver median": 20762
+  },
+  "mae_seconds": {
+    "Baseline (training mean)": 0.8205820913940824,
+    "Linear regression": 0.5358185081784336,
+    "Gradient boosting": 0.6017500504566293
+  },
+  "degradation": [
+    {
+      "effect": "SOFT",
+      "seconds_per_lap": 0.05149478140461582,
+      "ci_low": 0.035384918636640464,
+      "ci_high": 0.0717156872282038,
+      "n_laps": 2708
+    },
+    {
+      "effect": "MEDIUM",
+      "seconds_per_lap": 0.03473551070278533,
+      "ci_low": 0.025762287816928818,
+      "ci_high": 0.0440696184899682,
+      "n_laps": 8479
+    },
+    {
+      "effect": "HARD",
+      "seconds_per_lap": 0.023488013932327467,
+      "ci_low": 0.01601934919784405,
+      "ci_high": 0.031310579007939966,
+      "n_laps": 9575
+    },
+    {
+      "effect": "fuel",
+      "seconds_per_lap": -0.04409772625110358,
+      "ci_low": -0.050528854414743994,
+      "ci_high": -0.03896763564715129,
+      "n_laps": 20762
+    }
+  ],
+  "n_races": 21,
+  "n_test_races": 6
+}
